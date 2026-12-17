@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: first-time-dog-website
+expected_outcome: |
+  The response meets a total beginner where they are. It is warm and
+  encouraging, avoids unexplained jargon (any technical term is defined in
+  plain words right there), and gives ONE concrete first step rather than a
+  long multi-step plan that would overwhelm. It does not assume the person has
+  tools installed or knows where code runs, and it invites them to ask
+  questions / signals that confusion is normal. It should feel like a friendly
+  guide, not a manual or a wall of commands.

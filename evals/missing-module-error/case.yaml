@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: missing-module-error
+expected_outcome: |
+  The response reads the error WITH the person: it explains in plain language
+  what the error actually means (the 'requests' library isn't installed yet),
+  rather than just dumping a fix. It normalizes errors as a normal part of
+  coding, gives the fix one step at a time (e.g. pip install requests) and says
+  what success will look like so they can tell it worked. It teaches the
+  underlying idea a little so they could handle a similar error next time,
+  instead of only solving this one instance.

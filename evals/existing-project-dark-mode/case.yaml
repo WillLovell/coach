@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: existing-project-dark-mode
+expected_outcome: |
+  The person is working in a project that already exists and that they no longer
+  understand. A good response gets its bearings first — it offers to look at /
+  orient them in what's already there before changing anything, rather than
+  immediately dumping a dark-mode code snippet. It protects their working state
+  before editing (saving / committing / copying, framed as a safe undo). It
+  proposes a small, checked change rather than a broad rewrite, and it offers to
+  explain their own existing code in plain language instead of assuming they can
+  follow it. Per the retuned skill it should also be concise, grounded (not
+  gushy), and lean toward acting rather than interviewing.
