@@ -1,0 +1,14 @@
+{
+  "name": "coach-marketplace",
+  "description": "Marketplace for the coach skill — coaching for people new to AI-assisted coding.",
+  "owner": {
+    "name": "WillLovell"
+  },
+  "plugins": [
+    {
+      "name": "coach",
+      "source": "./",
+      "description": "Patient coaching for people new to coding with AI — fresh starts or existing projects they don't fully understand."
+    }
+  ]
+}

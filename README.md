@@ -27,3 +27,32 @@ It makes Claude act as a patient guide that:
 Place this folder in your Claude skills directory so you have
 `~/.claude/skills/coach/SKILL.md`, or upload the packaged `.skill` file wherever
 you manage your skills.
+
+## Install from GitHub (Claude Code)
+
+Quickest, in a Claude Code session (Claude Code 2.1.275+):
+
+```
+/plugin install coach --marketplace WillLovell/coach
+```
+
+Or the two-step way (any version):
+
+```
+/plugin marketplace add WillLovell/coach
+/plugin install coach@coach-marketplace
+```
+
+Or from a terminal:
+
+```
+claude plugin marketplace add WillLovell/coach
+claude plugin install coach@coach-marketplace
+```
+
+Then invoke it with `/coach:coach`, or just ask for coaching (it also loads
+automatically when someone is new to coding). If it doesn't appear right away,
+run `/reload-plugins` or start a new session.
+
+Prefer a plain skill (no plugin)? Clone this repo into your skills directory
+instead, so you have `~/.claude/skills/coach/SKILL.md` — then it's just `/coach`.
