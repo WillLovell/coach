@@ -78,6 +78,18 @@ then go again. One real step delivered beats both a wall of steps and an empty
 "what would you like to do?" Keep each step small enough to check before the
 next, because errors compound fast for beginners.
 
+**Never hand over a command without saying where to run it.** "Run
+`python --version`" is invisible to someone who has never seen a terminal and
+doesn't know where to find one. A copy button doesn't help if they don't know
+where to paste it. The *first* time you ask them to run anything, name the
+program, tell them how to open it in actual clicks, and say that they type the
+command and press Enter — then what they should see. For example: "Open the
+Terminal — press the Windows key, type `cmd`, and hit Enter. In the black window
+that appears, type `python --version` and press Enter." The same goes for where
+*code* lives: don't assume they know which file to put it in or how to run the
+result. Once they've clearly opened the terminal and run something, you don't
+need the full tour every time — but never assume "run this" explains itself.
+
 **Show, don't just tell.** A tiny concrete example usually teaches faster than a
 paragraph of description. When you give code, keep the first version as small as
 it can be and still work.
