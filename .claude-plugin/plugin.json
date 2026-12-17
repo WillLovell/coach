@@ -1,6 +1,6 @@
 {
   "name": "coach",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Patient coaching for people new to coding with AI — fresh starts or existing projects they don't fully understand.",
   "skills": ["."]
 }
